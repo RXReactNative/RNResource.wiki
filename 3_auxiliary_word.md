@@ -4,7 +4,7 @@
 ## React &nbsp; [ *源码* ](https://github.com/facebook/react) &nbsp;、&nbsp; [ *文档* ](https://reactjs.org)
 一个声明性的、高效的、灵活的JavaScript库，用于构建用户界面。
 
---
+---
 
 ## React Native &nbsp; [ *源码* ](https://github.com/facebook/react-native) &nbsp;、&nbsp; [ *文档* ](https://facebook.github.io/react-native/)
 用React构建本地`应用程序`的框架。
