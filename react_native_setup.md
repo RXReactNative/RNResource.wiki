@@ -2,8 +2,6 @@
 
 # React-native 的第一天 安装基础篇 <br>
 
-### time:2018-6-1
-
 (基于MaxOS + iOS) <br>
 
 ## 一、安装工具 
