@@ -118,7 +118,7 @@ License：收费
 
 <br>
 
-### 我用的是 Atom+Nuclide
+### 我用的是 VSCode
 很多人选择 1、vim &nbsp; 2、sublime &nbsp; 3、VS &nbsp; (我听到的心声是这样顺序)
 
 ---
