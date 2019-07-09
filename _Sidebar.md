@@ -3,6 +3,7 @@
 - [[0_auxiliary_word]]
 - [[1_react_native_setup]]
 - [[2_react_native_development_tool]]
+- [[3_study_react_native]]
 
 ## React-Native => npm
 - [[react_native_publish_npm]]
