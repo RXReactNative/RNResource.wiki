@@ -1,1 +1,10 @@
-npm
+RNResource Wiki
+============
+- [[Home]] of the Wiki
+- [[0_auxiliary_word]]
+- [[1_react_native_setup]]
+- [[2_react_native_development_tool]]
+
+React-Native => npm
+============
+- [[react_native_publish_npm]]
