@@ -3,7 +3,7 @@
 https://github.com/crazycodeboy/RNStudyNotes
 
 二、分类学习 <br />
-https://github.com/crazycodeboy/react-native-awesome
+https://github.com/crazycodeboy/react-native-awesome <br />
 https://github.com/reactnativecn/react-native-guide
 
 三、我个人入门的观看视频 <br />
