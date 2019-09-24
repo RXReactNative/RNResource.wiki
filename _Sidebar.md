@@ -9,5 +9,5 @@
 - [[react_native_publish_npm]]
 
 ## React-Native => web
-- [[eact_native_web_earlyVersion]]
+- [[react_native_web_earlyVersion]]
 - [[react_native_web_lastVersion]]
