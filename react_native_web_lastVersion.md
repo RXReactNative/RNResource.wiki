@@ -18,6 +18,76 @@ end Date: 2019-9-12
 
 ---
 
+```json
+{
+  "name": "app",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "start": "node node_modules/react-native/local-cli/cli.js start",
+    "test": "jest"
+  },
+  "dependencies": {
+    "react": "16.8.6",
+    "react-art": "^16.8.6",
+    "react-dom": "^16.8.6",
+    "react-mobile-datepicker": "^4.0.2",
+    "react-native": "0.60.4",
+    "react-native-camera-roll-picker": "^1.3.0",
+    "react-native-code-push": "5.6.0",
+    "react-native-keyboard-aware-scroll-view": "^0.5.0",
+    "react-native-md5": "^1.0.0",
+    "react-native-plugin-zhugeio": "^1.1.2",
+    "react-native-popup-dialog": "^0.18.0",
+    "react-native-simple-store": "^1.3.0",
+    "react-native-smart-button": "^2.0.4-beta.1",
+    "react-native-svg": "^9.6.4",
+    "react-native-swiper": "^1.5.13",
+    "react-native-web": "^0.11.7",
+    "react-native-web-webview": "^0.2.8",
+    "react-navigation": "^3.8.0",
+    "react-redux": "^5.0.7",
+    "redux": "^4.0.0",
+    "redux-logger": "^3.0.6",
+    "redux-thunk": "^2.3.0",
+    "weixin-js-sdk": "^1.4.0-test"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.5.5",
+    "@babel/preset-env": "^7.5.5",
+    "@babel/runtime": "^7.5.5",
+    "@react-native-community/eslint-config": "^0.0.5",
+    "babel-jest": "^24.8.0",
+    "babel-loader": "^7.1.5",
+    "babel-plugin-react-native-web": "^0.11.5",
+    "babel-preset-es2015": "^6.24.1",
+    "babel-preset-react": "^6.24.1",
+    "babel-preset-react-native": "^4.0.1",
+    "babel-preset-stage-0": "^6.24.1",
+    "css-loader": "^3.1.0",
+    "file-loader": "^4.1.0",
+    "html-webpack-plugin": "^3.2.0",
+    "jest": "^24.8.0",
+    "metro-react-native-babel-preset": "^0.55.0",
+    "react-native-gesture-handler": "^1.3.0",
+    "react-native-reanimated": "^1.1.0",
+    "react-native-web-image-loader": "^0.0.7",
+    "react-test-renderer": "16.8.6",
+    "redux-devtools": "^3.5.0",
+    "style-loader": "^0.23.1",
+    "url-loader": "^2.1.0",
+    "webpack": "^4.39.1",
+    "webpack-cli": "^3.3.6",
+    "webpack-dev-server": "^3.7.2",
+    "webpack-merge": "^4.2.1"
+  },
+  "jest": {
+    "preset": "react-native"
+  }
+}
+
+````
+
 ---
 
 <br />
