@@ -8,6 +8,73 @@ react-native-web: `0.10.0-alpha.2`
 
 ---
 
+```json
+{
+  "name": "App",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "start": "node node_modules/react-native/local-cli/cli.js start",
+    "test": "jest"
+  },
+  "dependencies": {
+    "react": "16.8.3",
+    "react-art": "^16.6.3",
+    "react-dom": "^16.6.3",
+    "react-mobile-datepicker": "^4.0.1",
+    "react-native": "0.59.10",
+    "react-native-code-push": "5.6.0",
+    "react-native-gesture-handler": "^1.3.0",
+    "react-native-keyboard-aware-scroll-view": "^0.5.0",
+    "react-native-md5": "^1.0.0",
+    "react-native-plugin-zhugeio": "^1.1.2",
+    "react-native-popup-dialog": "^0.18.0",
+    "react-native-scrollable-tab-view": "^0.8.0",
+    "react-native-simple-store": "^1.3.0",
+    "react-native-swiper": "^1.5.13",
+    "react-native-web": "^0.10.0-alpha.2",
+    "react-native-web-webview": "^0.2.8",
+    "react-navigation": "^3.8.0",
+    "react-redux": "^5.0.7",
+    "redux": "^4.0.0",
+    "redux-logger": "^3.0.6",
+    "redux-thunk": "^2.3.0",
+    "weixin-js-sdk": "^1.4.0-test"
+  },
+  "devDependencies": {
+    "babel": "6.23.0",
+    "babel-core": "6.26.0",
+    "babel-jest": "^24.8.0",
+    "babel-loader": "7.1.4",
+    "babel-plugin-module-resolver": "^3.1.1",
+    "babel-plugin-react-native-web": "^0.9.9",
+    "babel-plugin-react-transform": "3.0.0",
+    "babel-plugin-transform-runtime": "^6.23.0",
+    "metro-react-native-babel-preset": "0.54.1",
+    "babel-preset-es2015": "6.24.1",
+    "babel-preset-react": "6.24.1",
+    "babel-preset-react-native": "4.0.1",
+    "babel-preset-stage-0": "6.24.1",
+    "css-loader": "^2.0.2",
+    "file-loader": "^4.0.0",
+    "html-webpack-plugin": "^3.2.0",
+    "jest": "^24.8.0",
+    "react-native-web-image-loader": "0.0.6",
+    "react-test-renderer": "16.0.0-alpha.6",
+    "redux-devtools": "^3.4.1",
+    "style-loader": "^0.23.1",
+    "url-loader": "^1.1.2",
+    "webpack": "^4.27.1",
+    "webpack-cli": "^3.1.2",
+    "webpack-dev-server": "^3.1.14",
+    "webpack-merge": "^4.2.1"
+  },
+  "jest": {
+    "preset": "react-native"
+  }
+}
+````
+
 <br />
 
 # web / h5 / 微信公众号
