@@ -5,6 +5,7 @@
 
 `web` === `x0.png...xxx0.png` + `common.js` + `bundle.js` + `index.html`
 
+---
 
 ### 方案
 *1、[WebPack](https://github.com/webpack/webpack)*
@@ -20,3 +21,5 @@
 - demo: https://github.com/assuncaocharles/create-react-app-parcel
 
 ---
+
+<br />
