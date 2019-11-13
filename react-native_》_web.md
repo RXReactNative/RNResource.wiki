@@ -2,6 +2,7 @@
 `react-native` -> `app / web`
 
 `app` === `assets` + `bundle.js(iOS => index.ios.js / android =>index.android.js )`
+
 `web` === `x0.png...xxx0.png` + `common.js` + `bundle.js` + `index.html`
 
 
