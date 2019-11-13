@@ -20,7 +20,3 @@
 - demo: https://github.com/assuncaocharles/create-react-app-parcel
 
 ---
-
-### react-native 转 微信小程序
-
-#### 方案
