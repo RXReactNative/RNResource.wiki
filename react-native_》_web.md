@@ -7,7 +7,7 @@
 
 
 ### 方案
-1、[WebPack](https://github.com/webpack/webpack)
+*1、[WebPack](https://github.com/webpack/webpack)*
 - #### h5/微信公众号: 
 - - https://github.com/RXReactNative/RNResource/wiki/react_native_web_earlyVersion
 - - https://github.com/RXReactNative/RNResource/wiki/react_native_web_lastVersion
@@ -16,7 +16,7 @@
 - - https://github.com/areslabs/alita
 - - https://github.com/yorkie/react-native-wechat
 
-2、[parcel](https://github.com/parcel-bundler/parcel)
+*2、[parcel](https://github.com/parcel-bundler/parcel)*
 - demo: https://github.com/assuncaocharles/create-react-app-parcel
 
 ---
