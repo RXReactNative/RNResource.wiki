@@ -48,7 +48,7 @@
 ### 防止缓存方案
 
 #### 一、不建议用 <br />
-index.html中添加`自动清理缓存`
+index.html -> header 中添加`自动清理缓存`
 ```js
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
 <meta http-equiv="Pragma" content="no-cache" />
