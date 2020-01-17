@@ -7,7 +7,7 @@
 2. 电脑浏览器 打开 `公众号地址(h5)：https://www.rxsegment.com` 查看`index.html`源码中的
 
 ```html
-<!-- common.1579181753303.js  bundle.1579181753303.js   common和bundle后缀应该是一致的-->
+<!-- common.1579181753303.js  bundle.1579181753303.js common和bundle后缀应该是一致的-->
 <script type="text/javascript" src="common.1579181753303.js"></script>
 <script type="text/javascript" src="bundle.1579181753303.js"></script>
 <!-- 1579181753303：时间戳，看看日期，是否为上线日期  -->
