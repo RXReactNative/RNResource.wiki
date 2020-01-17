@@ -1,0 +1,32 @@
+## 微信公众号 - 遇到了问题
+线上 - - 不是最新代码，头疼不
+
+#### 一、检查代码
+1. 打包脚本的`console commit id` 和 `master 最新的 commit id`是否一致，确认打包是最新代码 <br /> <br />
+
+2. 电脑浏览器 打开 `公众号地址(h5)：https://www.rxsegment.com` 查看`index.html`源码中的
+
+```html
+<!-- common.1579181753303.js  bundle.1579181753303.js   common和bundle后缀应该是一致的-->
+<script type="text/javascript" src="common.1579181753303.js"></script>
+<script type="text/javascript" src="bundle.1579181753303.js"></script>
+<!-- 1579181753303：时间戳，看看日期，是否为上线日期  -->
+<!-- 确认线上是最新代码 -->
+```
+
+
+确认打包没有问题， 线上没有问题，那么试试第二步
+
+---
+
+#### 二、微信内部缓存
+1、iPhone -> 设置 -> 通用 -> 存储空间 -> 缓存  =>> `清理` <br />
+2、iPhone/Android -> 进入相应的公众号页面 -> 浏览器右上角`三个点` -> 底部弹框`刷新`
+
+---
+
+<br />
+<br />
+
+这第二步，明天不是正常操作，用户也不应该去关系这个操作，但是...
+<br />
