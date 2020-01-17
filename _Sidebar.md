@@ -18,3 +18,6 @@
 
 ## react-native => 微信小程序
 - []
+
+## 微信公众号-缓存问题
+- [[webpack-wxchat-cache]]
