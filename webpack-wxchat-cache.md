@@ -42,7 +42,10 @@
 
 <br /><br /><br />
 
-#### 不建议用 <br />
+
+### 防止缓存方案
+
+#### 一、不建议用 <br />
 index.html中添加`自动清理缓存`
 ```js
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
@@ -62,6 +65,25 @@ index.html中添加`自动清理缓存`
 // 其中http-equiv属性主要有以下几种参数：
 // 1、Expires(期限)
 // 说明：可以用于设定网页的到期时间。一旦网页过期，必须到服务器上重新传输。
+```
+
+二、WebPack 采用动态文件名
+```js
+//大多数采用
+   ...
+   output: { // 输出重构  打包编译后的 文件名称  【模块名称.版本号.时间戳】
+      filename: `js/[name]-[hash].js?time=${time}`,
+      chunkFilename: `js/[name]-[hash].js?time=${time}`,
+    },
+   ...
+
+//我采用
+   ...
+   output: {
+    chunkFilename:"common."+new Date().getTime()+".js",
+    filename: "bundle."+new Date().getTime()+".js",
+   }
+   ...
 ```
 
 <br /><br /><br />
