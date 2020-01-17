@@ -44,9 +44,19 @@
 
 #### 不建议用 <br />
 index.html中添加`自动清理缓存`
-```html
+```js
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
+
+
+// 附：
+// html页面中meta的作用
+// http-equiv顾名思义，相当于http的文件头作用，它可以向浏览器传回一些有用的信息，以帮助正确和精确地显示网页内容，与之对应的属性值为content，content中的内容其实就是各个参数的变量值。
+
+// 引用
+// meat标签的http-equiv属性语法格式是：＜meta http-equiv="参数" content="参数变量值"＞ ；其中http-equiv属性主要有以下几种参数：
+// 1、Expires(期限)
+// 说明：可以用于设定网页的到期时间。一旦网页过期，必须到服务器上重新传输。
 ```
 
