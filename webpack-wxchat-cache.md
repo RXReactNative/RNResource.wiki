@@ -88,4 +88,10 @@ index.html -> header 中添加`自动清理缓存`
    ...
 ```
 
-<br /><br /><br />
+<br />
+
+#### 参看
+Nginx缓存原理及配置(页面缓存) https://www.jianshu.com/p/0994f8da6128 <br />
+html设置http缓存代码 https://blog.csdn.net/museions/article/details/80870190 <br />
+
+<br /><br />
