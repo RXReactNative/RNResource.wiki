@@ -22,6 +22,8 @@
 #### 二、微信内部缓存
 1、iPhone -> 设置 -> 通用 -> 存储空间 -> 缓存  =>> `清理` <br />
 2、iPhone/Android -> 进入相应的公众号页面 -> 浏览器右上角`三个点` -> 底部弹框`刷新`
+3、取关公众号，重新关注；
+4、退出微信账号登陆，重新登陆微信；
 
 ---
 
@@ -34,3 +36,17 @@
 
 这第二步，明显不是正常操作，用户也不应该去关系这个操作，但是...
 <br />
+
+
+---
+
+<br /><br /><br />
+
+#### 不建议用 <br />
+index.html中添加`自动清理缓存`
+```html
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+<meta http-equiv="Pragma" content="no-cache" />
+<meta http-equiv="Expires" content="0" />
+```
+
