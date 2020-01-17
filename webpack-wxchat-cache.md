@@ -69,7 +69,7 @@ index.html -> header 中添加`自动清理缓存`
 // 说明：可以用于设定网页的到期时间。一旦网页过期，必须到服务器上重新传输。
 ```
 
-二、WebPack 采用动态文件名。([我使用的,请点击查看](https://github.com/RXReactNative/react-native-rxsegment))
+二、WebPack 采用动态文件名。([我使用的,请点击查看](https://github.com/RXReactNative/react-native-rxsegment/blob/master/web/webpack.base.config.js))
 ```js
 //大多数采用
    ...
