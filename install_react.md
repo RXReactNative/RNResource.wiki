@@ -1,7 +1,32 @@
-安装 React
+先学些webpack配置
 ```sh
 # 1、
 
 # 2、安装 webpack
 npm i webpack webpack-cli webpack-dev-server -D
+
+# 3、安装webpack 插件html-webpack-plugin：
+npm i html-webpack-plugin -D
+
+# -D 代表上线不用，开发时用的工具。
+# -S 代表开发、上线都需要用到的。
 ```
+
+webpack:
+
+webpack-cli:
+
+webpack-dev-server 打包好的 main.js 是托管到了内存中；所以在项目根目录看不到；
+但是，我们可以认为，在项目根目录中，有一个看不到的 main.js。
+
+html-webpack-plugin：在内存中自动导入生成的 index 页面插件；并会在 index.html 中自动插入 js 脚本(导入mian.js文件)。
+
+自动导入内存的好处(webpack-dev-server、html-webpack-plugi)：
+1、在内存中操作，不会影响(windows)磁盘的多次访问
+2、(webpack-dev-server)修改代码后，自动编译并生成新的代码，不需要刷新 网页
+
+---
+
+学习React
+1. 专门用于创建组件和虚拟DOM，同时组件的生命周期都在这个包中。
+2. react-dom: 专门进行DOM操作的，最主要的应用场景，就是ReactDOM.render()。
