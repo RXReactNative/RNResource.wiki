@@ -31,3 +31,7 @@ html-webpack-plugin：在内存中自动导入生成的 index 页面插件；并
 学习React
 1. 专门用于创建组件和虚拟DOM，同时组件的生命周期都在这个包中。
 2. react-dom: 专门进行DOM操作的，最主要的应用场景，就是ReactDOM.render()。
+
+```sh
+npm i react react-dom -S
+```
