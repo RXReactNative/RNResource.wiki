@@ -1,6 +1,7 @@
 先学些webpack配置
 ```sh
-# 1、
+# 1、创建一个新项目
+npm init -y
 
 # 2、安装 webpack
 npm i webpack webpack-cli webpack-dev-server -D
