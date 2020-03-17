@@ -35,3 +35,11 @@ html-webpack-plugin：在内存中自动导入生成的 index 页面插件；并
 ```sh
 npm i react react-dom -S
 ```
+
+使用 JSX 语法：
+安装bebel
+```sh
+npm i babel-core babel-loader babel-plugin-transform-runtime -D
+# npm i babel-preset-env babel-preset-stage-0 babel-preset-react -D
+npm i babel-preset-env babel-preset-react -D
+```
