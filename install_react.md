@@ -43,3 +43,8 @@ npm i babel-core babel-loader babel-plugin-transform-runtime -D
 # npm i babel-preset-env babel-preset-stage-0 babel-preset-react -D
 npm i babel-preset-env babel-preset-react -D
 ```
+
+[serve](https://github.com/zeit/serv)用于把 build 目录下的，文件变成可 真正的html
+```sh
+npm install -g serve
+```
