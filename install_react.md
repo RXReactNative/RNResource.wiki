@@ -1,3 +1,5 @@
+
+这个是 [2018年的黑马视频教程](https://www.bilibili.com/video/av37668737)，现在不用这个了。
 ### 一、先学些webpack配置
 ```sh
 # 1、创建一个新项目
@@ -42,6 +44,13 @@ npm i react react-dom -S
 npm i babel-core babel-loader babel-plugin-transform-runtime -D
 # npm i babel-preset-env babel-preset-stage-0 babel-preset-react -D
 npm i babel-preset-env babel-preset-react -D
+```
+
+---
+
+下面是 [React+React-router4.x+Ant Design+Flux视频教程](https://www.bilibili.com/video/av97239065)
+```sh
+  tnpx create-react-app react-demo
 ```
 
 [serve](https://github.com/zeit/serv)用于把 build 目录下的，文件变成可 真正的html
