@@ -12,8 +12,8 @@ npm i webpack webpack-cli webpack-dev-server -D
 # 3、安装webpack 插件html-webpack-plugin：
 npm i html-webpack-plugin -D
 
-# -D 代表上线不用，开发时用的工具。
-# -S 代表开发、上线都需要用到的。
+# -D 代表上线不用，开发时用的工具。   也可以写 --save-dev
+# -S 代表开发、上线都需要用到的。     也可以写 --save
 ```
 
 webpack:
